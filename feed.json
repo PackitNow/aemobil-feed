@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-04-01T20:00:00Z",
+  "disruptions": [
+    {
+      "id": "example-001",
+      "title": "Beispiel-Störung (Testdaten)",
+      "description": "Dies ist ein Beispieleintrag. Ersetze diesen mit echten Störungsmeldungen über GitHub.",
+      "severity": "info",
+      "affectedLines": [],
+      "validFrom": "2026-04-01T00:00:00Z",
+      "validUntil": "2026-04-02T00:00:00Z",
+      "link": null
+    }
+  ]
+}
